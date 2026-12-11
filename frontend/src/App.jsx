@@ -63,7 +63,7 @@ export default function App() {
     <div className="page">
       <header className="top">
         <div>
-          <h1>Taskboard v2</h1>
+          <h1>Taskboard</h1>
           <p className="summary">
             {tasks.length === 0
               ? 'No tasks yet'
